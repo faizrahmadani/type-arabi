@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="TypeArabi.Api.Tests/TypeArabi.Api.Tests.csproj" />
+  <Project Path="TypeArabi.Api/TypeArabi.Api.csproj" />
+</Solution>
