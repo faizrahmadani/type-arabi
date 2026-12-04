@@ -1,0 +1,31 @@
+# Node
+node_modules/
+dist/
+coverage/
+*.local
+.vite/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+artifacts/
+TestResults/
+
+# Editors / OS
+.idea/
+.DS_Store
+Thumbs.db
+
+# Generated Arabic assets (rebuild with pnpm build:arabic)
+public/arabic/*.json
+
+# Logs
+*.log
