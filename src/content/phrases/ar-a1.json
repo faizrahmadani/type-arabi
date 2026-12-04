@@ -1,0 +1,602 @@
+[
+  {
+    "id": "ar-0001",
+    "arabic": "مَرْحَبًا",
+    "arabicPlain": "مرحبا",
+    "transliteration": "marḥaban",
+    "translation": { "id": "halo", "en": "hello" },
+    "audio": "audio/ar/0001-marhaban.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0002",
+    "arabic": "شُكْرًا",
+    "arabicPlain": "شكرا",
+    "transliteration": "shukran",
+    "translation": { "id": "terima kasih", "en": "thank you" },
+    "audio": "audio/ar/0002-shukran.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0003",
+    "arabic": "نَعَمْ",
+    "arabicPlain": "نعم",
+    "transliteration": "naʿam",
+    "translation": { "id": "ya", "en": "yes" },
+    "audio": "audio/ar/0003-naam.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0004",
+    "arabic": "لَا",
+    "arabicPlain": "لا",
+    "transliteration": "lā",
+    "translation": { "id": "tidak", "en": "no" },
+    "audio": "audio/ar/0004-la.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0005",
+    "arabic": "مَا",
+    "arabicPlain": "ما",
+    "transliteration": "mā",
+    "translation": { "id": "apa", "en": "what" },
+    "audio": "audio/ar/0005-ma.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0006",
+    "arabic": "لِي",
+    "arabicPlain": "لي",
+    "transliteration": "lī",
+    "translation": { "id": "untukku", "en": "for me" },
+    "audio": "audio/ar/0006-li.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0007",
+    "arabic": "مَال",
+    "arabicPlain": "مال",
+    "transliteration": "māl",
+    "translation": { "id": "harta", "en": "money" },
+    "audio": "audio/ar/0007-mal.mp3",
+    "level": "A1",
+    "category": "shopping"
+  },
+  {
+    "id": "ar-0008",
+    "arabic": "بَيْت",
+    "arabicPlain": "بيت",
+    "transliteration": "bayt",
+    "translation": { "id": "rumah", "en": "house" },
+    "audio": "audio/ar/0008-bayt.mp3",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "id": "ar-0009",
+    "arabic": "بِنْت",
+    "arabicPlain": "بنت",
+    "transliteration": "bint",
+    "translation": { "id": "anak perempuan", "en": "girl" },
+    "audio": "audio/ar/0009-bint.mp3",
+    "level": "A1",
+    "category": "family"
+  },
+  {
+    "id": "ar-0010",
+    "arabic": "تِين",
+    "arabicPlain": "تين",
+    "transliteration": "tīn",
+    "translation": { "id": "buah tin", "en": "fig" },
+    "audio": "audio/ar/0010-tin.mp3",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "ar-0011",
+    "arabic": "مِنْ",
+    "arabicPlain": "من",
+    "transliteration": "min",
+    "translation": { "id": "dari", "en": "from" },
+    "audio": "audio/ar/0011-min.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0012",
+    "arabic": "يَوْم",
+    "arabicPlain": "يوم",
+    "transliteration": "yawm",
+    "translation": { "id": "hari", "en": "day" },
+    "audio": "audio/ar/0012-yawm.mp3",
+    "level": "A1",
+    "category": "time"
+  },
+  {
+    "id": "ar-0013",
+    "arabic": "نَوْم",
+    "arabicPlain": "نوم",
+    "transliteration": "nawm",
+    "translation": { "id": "tidur", "en": "sleep" },
+    "audio": "audio/ar/0013-nawm.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0014",
+    "arabic": "لَوْن",
+    "arabicPlain": "لون",
+    "transliteration": "lawn",
+    "translation": { "id": "warna", "en": "color" },
+    "audio": "audio/ar/0014-lawn.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0015",
+    "arabic": "سَلَام",
+    "arabicPlain": "سلام",
+    "transliteration": "salām",
+    "translation": { "id": "damai", "en": "peace" },
+    "audio": "audio/ar/0015-salam.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0016",
+    "arabic": "كِتَاب",
+    "arabicPlain": "كتاب",
+    "transliteration": "kitāb",
+    "translation": { "id": "buku", "en": "book" },
+    "audio": "audio/ar/0016-kitab.mp3",
+    "level": "A1",
+    "category": "school"
+  },
+  {
+    "id": "ar-0017",
+    "arabic": "مَكْتَب",
+    "arabicPlain": "مكتب",
+    "transliteration": "maktab",
+    "translation": { "id": "meja", "en": "desk" },
+    "audio": "audio/ar/0017-maktab.mp3",
+    "level": "A1",
+    "category": "school"
+  },
+  {
+    "id": "ar-0018",
+    "arabic": "شَمْس",
+    "arabicPlain": "شمس",
+    "transliteration": "shams",
+    "translation": { "id": "matahari", "en": "sun" },
+    "audio": "audio/ar/0018-shams.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0019",
+    "arabic": "كَلَام",
+    "arabicPlain": "كلام",
+    "transliteration": "kalām",
+    "translation": { "id": "ucapan", "en": "speech" },
+    "audio": "audio/ar/0019-kalam.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0020",
+    "arabic": "دَار",
+    "arabicPlain": "دار",
+    "transliteration": "dār",
+    "translation": { "id": "rumah", "en": "home" },
+    "audio": "audio/ar/0020-dar.mp3",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "id": "ar-0021",
+    "arabic": "بَرْد",
+    "arabicPlain": "برد",
+    "transliteration": "bard",
+    "translation": { "id": "dingin", "en": "cold" },
+    "audio": "audio/ar/0021-bard.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0022",
+    "arabic": "رَمْل",
+    "arabicPlain": "رمل",
+    "transliteration": "raml",
+    "translation": { "id": "pasir", "en": "sand" },
+    "audio": "audio/ar/0022-raml.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0023",
+    "arabic": "أَنَا",
+    "arabicPlain": "أنا",
+    "transliteration": "anā",
+    "translation": { "id": "saya", "en": "I" },
+    "audio": "audio/ar/0023-ana.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0024",
+    "arabic": "أَب",
+    "arabicPlain": "أب",
+    "transliteration": "ab",
+    "translation": { "id": "ayah", "en": "father" },
+    "audio": "audio/ar/0024-ab.mp3",
+    "level": "A1",
+    "category": "family"
+  },
+  {
+    "id": "ar-0025",
+    "arabic": "أُمّ",
+    "arabicPlain": "أم",
+    "transliteration": "umm",
+    "translation": { "id": "ibu", "en": "mother" },
+    "audio": "audio/ar/0025-umm.mp3",
+    "level": "A1",
+    "category": "family"
+  },
+  {
+    "id": "ar-0026",
+    "arabic": "أَمَل",
+    "arabicPlain": "أمل",
+    "transliteration": "amal",
+    "translation": { "id": "harapan", "en": "hope" },
+    "audio": "audio/ar/0026-amal.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0027",
+    "arabic": "جَمَل",
+    "arabicPlain": "جمل",
+    "transliteration": "jamal",
+    "translation": { "id": "unta", "en": "camel" },
+    "audio": "audio/ar/0027-jamal.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0028",
+    "arabic": "حَجَر",
+    "arabicPlain": "حجر",
+    "transliteration": "ḥajar",
+    "translation": { "id": "batu", "en": "stone" },
+    "audio": "audio/ar/0028-hajar.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0029",
+    "arabic": "عَيْن",
+    "arabicPlain": "عين",
+    "transliteration": "ʿayn",
+    "translation": { "id": "mata", "en": "eye" },
+    "audio": "audio/ar/0029-ayn.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0030",
+    "arabic": "هُنَا",
+    "arabicPlain": "هنا",
+    "transliteration": "hunā",
+    "translation": { "id": "di sini", "en": "here" },
+    "audio": "audio/ar/0030-huna.mp3",
+    "level": "A1",
+    "category": "directions"
+  },
+  {
+    "id": "ar-0031",
+    "arabic": "قَلَم",
+    "arabicPlain": "قلم",
+    "transliteration": "qalam",
+    "translation": { "id": "pena", "en": "pen" },
+    "audio": "audio/ar/0031-qalam.mp3",
+    "level": "A1",
+    "category": "school"
+  },
+  {
+    "id": "ar-0032",
+    "arabic": "فَم",
+    "arabicPlain": "فم",
+    "transliteration": "fam",
+    "translation": { "id": "mulut", "en": "mouth" },
+    "audio": "audio/ar/0032-fam.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0033",
+    "arabic": "فَوْق",
+    "arabicPlain": "فوق",
+    "transliteration": "fawq",
+    "translation": { "id": "di atas", "en": "above" },
+    "audio": "audio/ar/0033-fawq.mp3",
+    "level": "A1",
+    "category": "directions"
+  },
+  {
+    "id": "ar-0034",
+    "arabic": "طَالِب",
+    "arabicPlain": "طالب",
+    "transliteration": "ṭālib",
+    "translation": { "id": "siswa", "en": "student" },
+    "audio": "audio/ar/0034-talib.mp3",
+    "level": "A1",
+    "category": "school"
+  },
+  {
+    "id": "ar-0035",
+    "arabic": "صَبْر",
+    "arabicPlain": "صبر",
+    "transliteration": "ṣabr",
+    "translation": { "id": "sabar", "en": "patience" },
+    "audio": "audio/ar/0035-sabr.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0036",
+    "arabic": "ضَرْس",
+    "arabicPlain": "ضرس",
+    "transliteration": "ḍars",
+    "translation": { "id": "gigi geraham", "en": "molar" },
+    "audio": "audio/ar/0036-dars.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0037",
+    "arabic": "زَيْت",
+    "arabicPlain": "زيت",
+    "transliteration": "zayt",
+    "translation": { "id": "minyak", "en": "oil" },
+    "audio": "audio/ar/0037-zayt.mp3",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "ar-0038",
+    "arabic": "ظِل",
+    "arabicPlain": "ظل",
+    "transliteration": "ẓill",
+    "translation": { "id": "bayangan", "en": "shadow" },
+    "audio": "audio/ar/0038-zill.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0039",
+    "arabic": "خُبْز",
+    "arabicPlain": "خبز",
+    "transliteration": "khubz",
+    "translation": { "id": "roti", "en": "bread" },
+    "audio": "audio/ar/0039-khubz.mp3",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "ar-0040",
+    "arabic": "ثَوْب",
+    "arabicPlain": "ثوب",
+    "transliteration": "thawb",
+    "translation": { "id": "pakaian", "en": "garment" },
+    "audio": "audio/ar/0040-thawb.mp3",
+    "level": "A1",
+    "category": "shopping"
+  },
+  {
+    "id": "ar-0041",
+    "arabic": "ذَهَب",
+    "arabicPlain": "ذهب",
+    "transliteration": "dhahab",
+    "translation": { "id": "emas", "en": "gold" },
+    "audio": "audio/ar/0041-dhahab.mp3",
+    "level": "A1",
+    "category": "shopping"
+  },
+  {
+    "id": "ar-0042",
+    "arabic": "ثَلْج",
+    "arabicPlain": "ثلج",
+    "transliteration": "thalj",
+    "translation": { "id": "salju", "en": "snow" },
+    "audio": "audio/ar/0042-thalj.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0043",
+    "arabic": "غَيْم",
+    "arabicPlain": "غيم",
+    "transliteration": "ghaym",
+    "translation": { "id": "awan", "en": "cloud" },
+    "audio": "audio/ar/0043-ghaym.mp3",
+    "level": "A1",
+    "category": "weather"
+  },
+  {
+    "id": "ar-0044",
+    "arabic": "غُرْفَة",
+    "arabicPlain": "غرفة",
+    "transliteration": "ghurfa",
+    "translation": { "id": "kamar", "en": "room" },
+    "audio": "audio/ar/0044-ghurfa.mp3",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "id": "ar-0045",
+    "arabic": "مَاء",
+    "arabicPlain": "ماء",
+    "transliteration": "māʾ",
+    "translation": { "id": "air", "en": "water" },
+    "audio": "audio/ar/0045-maa.mp3",
+    "level": "A1",
+    "category": "food"
+  },
+  {
+    "id": "ar-0046",
+    "arabic": "اِمْرَأَة",
+    "arabicPlain": "امرأة",
+    "transliteration": "imraʾa",
+    "translation": { "id": "perempuan", "en": "woman" },
+    "audio": "audio/ar/0046-imraa.mp3",
+    "level": "A1",
+    "category": "family"
+  },
+  {
+    "id": "ar-0047",
+    "arabic": "هُدَى",
+    "arabicPlain": "هدى",
+    "transliteration": "hudā",
+    "translation": { "id": "petunjuk", "en": "guidance" },
+    "audio": "audio/ar/0047-huda.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0048",
+    "arabic": "مُؤْمِن",
+    "arabicPlain": "مؤمن",
+    "transliteration": "muʾmin",
+    "translation": { "id": "orang beriman", "en": "believer" },
+    "audio": "audio/ar/0048-mumin.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0049",
+    "arabic": "رَئِيس",
+    "arabicPlain": "رئيس",
+    "transliteration": "raʾīs",
+    "translation": { "id": "presiden", "en": "president" },
+    "audio": "audio/ar/0049-rais.mp3",
+    "level": "A1",
+    "category": "work"
+  },
+  {
+    "id": "ar-0050",
+    "arabic": "إِلَى",
+    "arabicPlain": "إلى",
+    "transliteration": "ilā",
+    "translation": { "id": "ke", "en": "to" },
+    "audio": "audio/ar/0050-ila.mp3",
+    "level": "A1",
+    "category": "directions"
+  },
+  {
+    "id": "ar-0051",
+    "arabic": "إِنْسَان",
+    "arabicPlain": "إنسان",
+    "transliteration": "insān",
+    "translation": { "id": "manusia", "en": "human" },
+    "audio": "audio/ar/0051-insan.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0052",
+    "arabic": "آمِن",
+    "arabicPlain": "آمن",
+    "transliteration": "āmin",
+    "translation": { "id": "aman", "en": "safe" },
+    "audio": "audio/ar/0052-amin.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0053",
+    "arabic": "قُرْآن",
+    "arabicPlain": "قرآن",
+    "transliteration": "qurʾān",
+    "translation": { "id": "Al-Qur'an", "en": "Quran" },
+    "audio": "audio/ar/0053-quran.mp3",
+    "level": "A1",
+    "category": "general"
+  },
+  {
+    "id": "ar-0054",
+    "arabic": "مِنْ بَيْتٍ",
+    "arabicPlain": "من بيت",
+    "transliteration": "min baytin",
+    "translation": { "id": "dari sebuah rumah", "en": "from a house" },
+    "audio": "audio/ar/0054-min-bayt.mp3",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "id": "ar-0055",
+    "arabic": "صَبَاحُ الْخَيْرِ",
+    "arabicPlain": "صباح الخير",
+    "transliteration": "ṣabāḥu al-khayr",
+    "translation": { "id": "selamat pagi", "en": "good morning" },
+    "audio": "audio/ar/0055-sabah-alkhayr.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0056",
+    "arabic": "كَيْفَ حَالُكَ",
+    "arabicPlain": "كيف حالك",
+    "transliteration": "kayfa ḥāluka",
+    "translation": { "id": "bagaimana kabarmu?", "en": "how are you?" },
+    "audio": "audio/ar/0056-kayfa-haluka.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0057",
+    "arabic": "هَذَا كِتَابٌ",
+    "arabicPlain": "هذا كتاب",
+    "transliteration": "hādhā kitābun",
+    "translation": { "id": "ini sebuah buku", "en": "this is a book" },
+    "audio": "audio/ar/0057-hadha-kitab.mp3",
+    "level": "A1",
+    "category": "school"
+  },
+  {
+    "id": "ar-0058",
+    "arabic": "ذَلِكَ بَيْتٌ",
+    "arabicPlain": "ذلك بيت",
+    "transliteration": "dhālika baytun",
+    "translation": { "id": "itu sebuah rumah", "en": "that is a house" },
+    "audio": "audio/ar/0058-dhalika-bayt.mp3",
+    "level": "A1",
+    "category": "home"
+  },
+  {
+    "id": "ar-0059",
+    "arabic": "إِلَى اللِّقَاءِ",
+    "arabicPlain": "إلى اللقاء",
+    "transliteration": "ilā al-liqāʾ",
+    "translation": { "id": "sampai jumpa", "en": "goodbye" },
+    "audio": "audio/ar/0059-ila-alliqa.mp3",
+    "level": "A1",
+    "category": "greetings"
+  },
+  {
+    "id": "ar-0060",
+    "arabic": "الْقُرْآن",
+    "arabicPlain": "القرآن",
+    "transliteration": "al-qurʾān",
+    "translation": { "id": "Al-Qur'an", "en": "the Quran" },
+    "audio": "audio/ar/0060-alquran.mp3",
+    "level": "A1",
+    "category": "general"
+  }
+]

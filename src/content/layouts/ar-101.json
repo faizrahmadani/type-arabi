@@ -1,0 +1,378 @@
+{
+  "id": "ar-101",
+  "name": "Arabic (101)",
+  "direction": "rtl",
+  "keys": [
+    {
+      "id": "ar:ذ",
+      "char": "ذ",
+      "code": "Backquote",
+      "shift": false,
+      "row": 0,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ذ", "final": "ـذ" }
+    },
+    {
+      "id": "ar:ض",
+      "char": "ض",
+      "code": "KeyQ",
+      "shift": false,
+      "row": 1,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ض", "initial": "ضـ", "medial": "ـضـ", "final": "ـض" }
+    },
+    {
+      "id": "ar:ص",
+      "char": "ص",
+      "code": "KeyW",
+      "shift": false,
+      "row": 1,
+      "finger": "ring",
+      "isHome": false,
+      "forms": { "isolated": "ص", "initial": "صـ", "medial": "ـصـ", "final": "ـص" }
+    },
+    {
+      "id": "ar:ث",
+      "char": "ث",
+      "code": "KeyE",
+      "shift": false,
+      "row": 1,
+      "finger": "middle",
+      "isHome": false,
+      "forms": { "isolated": "ث", "initial": "ثـ", "medial": "ـثـ", "final": "ـث" }
+    },
+    {
+      "id": "ar:ق",
+      "char": "ق",
+      "code": "KeyR",
+      "shift": false,
+      "row": 1,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ق", "initial": "قـ", "medial": "ـقـ", "final": "ـق" }
+    },
+    {
+      "id": "ar:ف",
+      "char": "ف",
+      "code": "KeyT",
+      "shift": false,
+      "row": 1,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ف", "initial": "فـ", "medial": "ـفـ", "final": "ـف" }
+    },
+    {
+      "id": "ar:غ",
+      "char": "غ",
+      "code": "KeyY",
+      "shift": false,
+      "row": 1,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "غ", "initial": "غـ", "medial": "ـغـ", "final": "ـغ" }
+    },
+    {
+      "id": "ar:ع",
+      "char": "ع",
+      "code": "KeyU",
+      "shift": false,
+      "row": 1,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ع", "initial": "عـ", "medial": "ـعـ", "final": "ـع" }
+    },
+    {
+      "id": "ar:ه",
+      "char": "ه",
+      "code": "KeyI",
+      "shift": false,
+      "row": 1,
+      "finger": "middle",
+      "isHome": false,
+      "forms": { "isolated": "ه", "initial": "هـ", "medial": "ـهـ", "final": "ـه" }
+    },
+    {
+      "id": "ar:خ",
+      "char": "خ",
+      "code": "KeyO",
+      "shift": false,
+      "row": 1,
+      "finger": "ring",
+      "isHome": false,
+      "forms": { "isolated": "خ", "initial": "خـ", "medial": "ـخـ", "final": "ـخ" }
+    },
+    {
+      "id": "ar:ح",
+      "char": "ح",
+      "code": "KeyP",
+      "shift": false,
+      "row": 1,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ح", "initial": "حـ", "medial": "ـحـ", "final": "ـح" }
+    },
+    {
+      "id": "ar:ج",
+      "char": "ج",
+      "code": "BracketLeft",
+      "shift": false,
+      "row": 1,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ج", "initial": "جـ", "medial": "ـجـ", "final": "ـج" }
+    },
+    {
+      "id": "ar:د",
+      "char": "د",
+      "code": "BracketRight",
+      "shift": false,
+      "row": 1,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "د", "final": "ـد" }
+    },
+    {
+      "id": "ar:ش",
+      "char": "ش",
+      "code": "KeyA",
+      "shift": false,
+      "row": 2,
+      "finger": "pinky",
+      "isHome": true,
+      "forms": { "isolated": "ش", "initial": "شـ", "medial": "ـشـ", "final": "ـش" }
+    },
+    {
+      "id": "ar:س",
+      "char": "س",
+      "code": "KeyS",
+      "shift": false,
+      "row": 2,
+      "finger": "ring",
+      "isHome": true,
+      "forms": { "isolated": "س", "initial": "سـ", "medial": "ـسـ", "final": "ـس" }
+    },
+    {
+      "id": "ar:ي",
+      "char": "ي",
+      "code": "KeyD",
+      "shift": false,
+      "row": 2,
+      "finger": "middle",
+      "isHome": true,
+      "forms": { "isolated": "ي", "initial": "يـ", "medial": "ـيـ", "final": "ـي" }
+    },
+    {
+      "id": "ar:ب",
+      "char": "ب",
+      "code": "KeyF",
+      "shift": false,
+      "row": 2,
+      "finger": "index",
+      "isHome": true,
+      "forms": { "isolated": "ب", "initial": "بـ", "medial": "ـبـ", "final": "ـب" }
+    },
+    {
+      "id": "ar:ل",
+      "char": "ل",
+      "code": "KeyG",
+      "shift": false,
+      "row": 2,
+      "finger": "index",
+      "isHome": true,
+      "forms": { "isolated": "ل", "initial": "لـ", "medial": "ـلـ", "final": "ـل" }
+    },
+    {
+      "id": "ar:ا",
+      "char": "ا",
+      "code": "KeyH",
+      "shift": false,
+      "row": 2,
+      "finger": "index",
+      "isHome": true,
+      "forms": { "isolated": "ا", "final": "ـا" }
+    },
+    {
+      "id": "ar:ت",
+      "char": "ت",
+      "code": "KeyJ",
+      "shift": false,
+      "row": 2,
+      "finger": "index",
+      "isHome": true,
+      "forms": { "isolated": "ت", "initial": "تـ", "medial": "ـتـ", "final": "ـت" }
+    },
+    {
+      "id": "ar:ن",
+      "char": "ن",
+      "code": "KeyK",
+      "shift": false,
+      "row": 2,
+      "finger": "middle",
+      "isHome": true,
+      "forms": { "isolated": "ن", "initial": "نـ", "medial": "ـنـ", "final": "ـن" }
+    },
+    {
+      "id": "ar:م",
+      "char": "م",
+      "code": "KeyL",
+      "shift": false,
+      "row": 2,
+      "finger": "ring",
+      "isHome": true,
+      "forms": { "isolated": "م", "initial": "مـ", "medial": "ـمـ", "final": "ـم" }
+    },
+    {
+      "id": "ar:ك",
+      "char": "ك",
+      "code": "Semicolon",
+      "shift": false,
+      "row": 2,
+      "finger": "pinky",
+      "isHome": true,
+      "forms": { "isolated": "ك", "initial": "كـ", "medial": "ـكـ", "final": "ـك" }
+    },
+    {
+      "id": "ar:ط",
+      "char": "ط",
+      "code": "Quote",
+      "shift": false,
+      "row": 2,
+      "finger": "pinky",
+      "isHome": true,
+      "forms": { "isolated": "ط", "initial": "طـ", "medial": "ـطـ", "final": "ـط" }
+    },
+    {
+      "id": "ar:ئ",
+      "char": "ئ",
+      "code": "KeyZ",
+      "shift": false,
+      "row": 3,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ئ", "initial": "ئـ", "medial": "ـئـ", "final": "ـئ" }
+    },
+    {
+      "id": "ar:ء",
+      "char": "ء",
+      "code": "KeyX",
+      "shift": false,
+      "row": 3,
+      "finger": "ring",
+      "isHome": false,
+      "forms": { "isolated": "ء" }
+    },
+    {
+      "id": "ar:ؤ",
+      "char": "ؤ",
+      "code": "KeyC",
+      "shift": false,
+      "row": 3,
+      "finger": "middle",
+      "isHome": false,
+      "forms": { "isolated": "ؤ", "final": "ـؤ" }
+    },
+    {
+      "id": "ar:ر",
+      "char": "ر",
+      "code": "KeyV",
+      "shift": false,
+      "row": 3,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ر", "final": "ـر" }
+    },
+    {
+      "id": "ar:لا",
+      "char": "لا",
+      "sequence": ["ل", "ا"],
+      "code": "KeyB",
+      "shift": false,
+      "row": 3,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "لا" }
+    },
+    {
+      "id": "ar:ى",
+      "char": "ى",
+      "code": "KeyN",
+      "shift": false,
+      "row": 3,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ى", "final": "ـى" }
+    },
+    {
+      "id": "ar:ة",
+      "char": "ة",
+      "code": "KeyM",
+      "shift": false,
+      "row": 3,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "ة", "final": "ـة" }
+    },
+    {
+      "id": "ar:و",
+      "char": "و",
+      "code": "Comma",
+      "shift": false,
+      "row": 3,
+      "finger": "middle",
+      "isHome": false,
+      "forms": { "isolated": "و", "final": "ـو" }
+    },
+    {
+      "id": "ar:ز",
+      "char": "ز",
+      "code": "Period",
+      "shift": false,
+      "row": 3,
+      "finger": "ring",
+      "isHome": false,
+      "forms": { "isolated": "ز", "final": "ـز" }
+    },
+    {
+      "id": "ar:ظ",
+      "char": "ظ",
+      "code": "Slash",
+      "shift": false,
+      "row": 3,
+      "finger": "pinky",
+      "isHome": false,
+      "forms": { "isolated": "ظ", "initial": "ظـ", "medial": "ـظـ", "final": "ـظ" }
+    },
+    {
+      "id": "ar:أ",
+      "char": "أ",
+      "code": "KeyH",
+      "shift": true,
+      "row": 2,
+      "finger": "index",
+      "isHome": true,
+      "forms": { "isolated": "أ", "final": "ـأ" }
+    },
+    {
+      "id": "ar:إ",
+      "char": "إ",
+      "code": "KeyY",
+      "shift": true,
+      "row": 1,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "إ", "final": "ـإ" }
+    },
+    {
+      "id": "ar:آ",
+      "char": "آ",
+      "code": "KeyN",
+      "shift": true,
+      "row": 3,
+      "finger": "index",
+      "isHome": false,
+      "forms": { "isolated": "آ", "final": "ـآ" }
+    }
+  ]
+}

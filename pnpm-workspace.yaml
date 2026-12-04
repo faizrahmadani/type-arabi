@@ -1,0 +1,4 @@
+minimumReleaseAgeExclude:
+  - prettier@3.10.2
+allowBuilds:
+  esbuild: true

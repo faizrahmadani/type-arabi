@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "levels": ["A1", "A2", "B1"],
+  "categories": [
+    { "id": "greetings", "idLabel": "Sapaan & perkenalan", "enLabel": "Greetings" },
+    { "id": "family", "idLabel": "Keluarga", "enLabel": "Family" },
+    { "id": "food", "idLabel": "Makanan & minuman", "enLabel": "Food & drink" },
+    { "id": "home", "idLabel": "Rumah & benda sehari-hari", "enLabel": "Home" },
+    { "id": "time", "idLabel": "Angka & waktu", "enLabel": "Time" },
+    { "id": "directions", "idLabel": "Arah & transportasi", "enLabel": "Directions" },
+    { "id": "shopping", "idLabel": "Belanja", "enLabel": "Shopping" },
+    { "id": "school", "idLabel": "Sekolah & pekerjaan", "enLabel": "School & work" },
+    { "id": "work", "idLabel": "Pekerjaan", "enLabel": "Work" },
+    { "id": "weather", "idLabel": "Cuaca & alam", "enLabel": "Weather & nature" },
+    { "id": "general", "idLabel": "Frasa umum", "enLabel": "General" }
+  ]
+}
