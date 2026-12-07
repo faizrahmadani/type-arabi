@@ -1,5 +1,5 @@
 import { KEY_ORDER, SPACE_KEY_ID, getKey } from './layout'
-import { getKeyStats, isMastered, isWeak } from './stats'
+import { accuracyOf, getKeyStats, isMastered, isWeak, MASTERED_MIN_SEEN } from './stats'
 import type { Exercise, FormName, Lesson, Phrase, Progress } from './types'
 
 export type LessonMode = 'regular' | 'revision'
@@ -128,12 +128,20 @@ export function planLesson(
   const introduced = introducedKeyIds(progress)
   const noKnownYet = known.length === 0 && introduced.length === 0
   // The physical lam-alef macro is only recorded when the learner uses B; a
-  // learner who types ل + ا separately must not be blocked from advancing.
+  // learner who types ل + ا separately must not be counted in the gate.
   const gateKeys = introduced.filter((keyId) => keyId !== 'ar:لا')
-  const allIntroducedMastered = gateKeys.every((keyId) => isMastered(getKeyStats(progress, keyId)))
+  // Progression is gated on exposure with a minimal success floor, not on
+  // mastery or speed. A beginner who is still slow or made a mistake keeps
+  // drilling weak keys in the same lesson, but must not be trapped in an
+  // endless revision loop. The floor prevents pure guesswork (wrong presses
+  // also raise `seen`) from opening the next stage.
+  const introducedSeenEnough = gateKeys.every((keyId) => {
+    const stats = getKeyStats(progress, keyId)
+    return stats.seen >= MASTERED_MIN_SEEN && accuracyOf(stats) >= 0.5
+  })
 
   let newKeys: string[] = []
-  if (mode !== 'revision' && (noKnownYet || (weak.length === 0 && allIntroducedMastered))) {
+  if (mode !== 'revision' && (noKnownYet || introducedSeenEnough)) {
     newKeys = nextNewKeyIds(progress, 2)
   }
 
@@ -195,28 +203,83 @@ export function planLesson(
     }
   }
 
-  for (const phrase of selected) {
-    if (exercises.length >= target) break
-    exercises.push(phraseExercise(phrase))
-  }
-
-  // Weak keys should appear at least three times, allowing the lesson to grow
-  // up to MAX_EXERCISES instead of cutting drills off at the target.
-  for (const keyId of weak) {
-    let appearances = exercises.filter((exercise) => {
+  const appearancesOf = (keyId: string): number =>
+    exercises.filter((exercise) => {
       if (exercise.type === 'word' || exercise.type === 'phrase') {
         return exercise.phrase.keys.includes(keyId)
       }
       return exercise.keyId === keyId
     }).length
-    while (appearances < 3 && exercises.length < MAX_EXERCISES) {
-      exercises.push({ type: 'revision', keyId })
-      appearances += 1
-    }
-  }
 
-  if (weak.length > 0 && exercises.length < target) {
-    exercises.push({ type: 'revision', keyId: weak[0] as string })
+  // Revision lessons (and lessons where the gate is closed) keep the original
+  // phrase-first order: phrases naturally cover weak keys and were always
+  // counted towards the three-appearance guarantee.
+  const usesOriginalOrder = mode === 'revision' || newKeys.length === 0
+  const weakDrillKeys = usesOriginalOrder
+    ? weak
+    : [...weak]
+        .sort((a, b) => {
+          const left = getKeyStats(progress, a)
+          const right = getKeyStats(progress, b)
+          return (
+            left.lastSeenAt - right.lastSeenAt ||
+            accuracyOf(left) - accuracyOf(right) ||
+            KEY_ORDER.indexOf(a) - KEY_ORDER.indexOf(b)
+          )
+        })
+        .slice(0, 3)
+
+  if (usesOriginalOrder) {
+    for (const phrase of selected) {
+      if (exercises.length >= target) break
+      exercises.push(phraseExercise(phrase))
+    }
+    for (let round = 1; round <= 3; round += 1) {
+      for (const keyId of weakDrillKeys) {
+        if (exercises.length >= MAX_EXERCISES) break
+        if (appearancesOf(keyId) < round) exercises.push({ type: 'revision', keyId })
+      }
+    }
+    if (weakDrillKeys.length > 0 && exercises.length < target) {
+      exercises.push({ type: 'revision', keyId: weakDrillKeys[0] as string })
+    }
+  } else {
+    // A regular lesson with new keys reserves phrase slots and full three
+    // appearances for each affordable weak key, so the exact scenario being
+    // fixed never turns into a drill-only lesson.
+    const reservedPhrases = Math.min(2, selected.length)
+    const affordableWeakKeys = Math.min(
+      weakDrillKeys.length,
+      Math.floor(Math.max(0, MAX_EXERCISES - exercises.length - reservedPhrases) / 3),
+    )
+    const affordableWeak = weakDrillKeys.slice(0, affordableWeakKeys)
+    const addedPhraseIds = new Set<string>()
+
+    for (const phrase of selected) {
+      if (addedPhraseIds.size >= reservedPhrases) break
+      exercises.push(phraseExercise(phrase))
+      addedPhraseIds.add(phrase.id)
+    }
+
+    // Round-robin: every selected weak key reaches three appearances before
+    // any key receives a fourth drill.
+    for (let round = 1; round <= 3; round += 1) {
+      for (const keyId of affordableWeak) {
+        if (exercises.length >= MAX_EXERCISES) break
+        if (appearancesOf(keyId) < round) exercises.push({ type: 'revision', keyId })
+      }
+    }
+
+    for (const phrase of selected) {
+      if (exercises.length >= target) break
+      if (addedPhraseIds.has(phrase.id)) continue
+      exercises.push(phraseExercise(phrase))
+      addedPhraseIds.add(phrase.id)
+    }
+
+    if (affordableWeak.length > 0 && exercises.length < target) {
+      exercises.push({ type: 'revision', keyId: affordableWeak[0] as string })
+    }
   }
 
   // Fill the minimum with drills from the pool; key drills may repeat safely.

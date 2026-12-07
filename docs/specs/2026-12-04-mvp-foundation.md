@@ -86,7 +86,9 @@ yang benar-benar berjalan setelah setup, dan apa yang masih gap terhadap PRD.
 7. **`keys[]`**: diturunkan, tidak disimpan di JSON.
 8. **Weak drill**: diusahakan 3 kemunculan per key lemah, tetapi dibatasi maksimal
    14 exercise; jika key lemah sangat banyak, prioritas diberikan sesuai urutan
-   `KEY_ORDER`.
+   `KEY_ORDER`. **Update 2026-12-07:** key lemah tidak lagi mengunci huruf baru
+   dan drill regular dibatasi tiga key yang bergilir — lihat
+   `docs/specs/2026-12-07-progression-unlock.md`.
 9. **Cooldown frasa**: default 0 di scaffold agar konten seed yang kecil tetap
    cukup; produksi sebaiknya memakai cooldown (mis. 12 jam).
 10. **Storage migration**: schema v1 menolak versi lain dan fallback ke state awal;
