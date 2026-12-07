@@ -169,7 +169,7 @@ describe('planLesson', () => {
     expect(Object.keys(progress.keys).length).toBeGreaterThanOrEqual(10)
   })
 
-  it('does not introduce new keys until introduced keys are mastered', () => {
+  it('does not introduce new keys until introduced keys have been seen three times', () => {
     const progress = progressWith(['ar:ا', 'ar:ل'], 2, 2)
     const lesson = planLesson(progress, PHRASES, { rng: mulberry32(5), now: 0 })
     expect(lesson.newKeys).toEqual([])
@@ -178,6 +178,135 @@ describe('planLesson', () => {
       for (const keyId of targetIds(exercise)) {
         expect(['ar:ا', 'ar:ل', 'space']).toContain(keyId)
       }
+    }
+  })
+
+  it('introduces new keys for a slow but accurate learner', () => {
+    let progress = progressWith(['ar:ا', 'ar:ل'], 3, 3)
+    progress = {
+      ...progress,
+      keys: {
+        ...progress.keys,
+        'ar:ا': { ...progress.keys['ar:ا']!, totalTimeMs: 9000, timedCount: 3 },
+        'ar:ل': { ...progress.keys['ar:ل']!, totalTimeMs: 9000, timedCount: 3 },
+      },
+    }
+
+    const lesson = planLesson(progress, PHRASES, { rng: mulberry32(11), now: 0 })
+
+    expect(
+      lesson.exercises.some((exercise) => exercise.type === 'word' || exercise.type === 'phrase'),
+    ).toBe(true)
+
+    expect(lesson.weakKeys).toEqual(['ar:ا', 'ar:ل'])
+    expect(lesson.newKeys).toEqual(['ar:م', 'ar:ي'])
+  })
+
+  it('drills weak keys alongside newly introduced keys', () => {
+    let progress = progressWith(['ar:ا', 'ar:ل'], 3, 3)
+    progress = {
+      ...progress,
+      keys: {
+        ...progress.keys,
+        'ar:ب': {
+          keyId: 'ar:ب',
+          seen: 4,
+          correct: 2,
+          incorrect: 2,
+          totalTimeMs: 0,
+          timedCount: 0,
+          lastSeenAt: 1,
+        },
+      },
+    }
+
+    const lesson = planLesson(progress, PHRASES, { rng: mulberry32(12), now: 0 })
+
+    expect(lesson.newKeys).toEqual(['ar:ت', 'ar:ن'])
+    expect(
+      lesson.exercises.filter(
+        (exercise) => exercise.type === 'revision' && exercise.keyId === 'ar:ب',
+      ).length,
+    ).toBeGreaterThanOrEqual(3)
+  })
+
+  it('caps weak drills when new keys are introduced', () => {
+    const progress = progressWith(['ar:ا', 'ar:ل', 'ar:م', 'ar:ي', 'ar:ب', 'ar:ت'], 4, 2)
+    const lesson = planLesson(progress, PHRASES, { rng: mulberry32(13), now: 0 })
+    const revisionKeys = new Set(
+      lesson.exercises.flatMap((exercise) =>
+        exercise.type === 'revision' ? [exercise.keyId] : [],
+      ),
+    )
+
+    expect(revisionKeys.size).toBeLessThanOrEqual(3)
+    for (const keyId of revisionKeys) {
+      const appearances = lesson.exercises.filter((exercise) =>
+        targetIds(exercise).includes(keyId),
+      ).length
+      expect(appearances).toBeGreaterThanOrEqual(3)
+    }
+    for (const keyId of lesson.newKeys) {
+      const appearances = lesson.exercises.filter((exercise) =>
+        targetIds(exercise).includes(keyId),
+      ).length
+      expect(appearances).toBeGreaterThanOrEqual(2)
+    }
+  })
+
+  it('does not unlock new keys from wrong presses alone', () => {
+    let progress = emptyProgress(0)
+    progress = {
+      ...progress,
+      keys: {
+        'ar:ا': {
+          keyId: 'ar:ا',
+          seen: 20,
+          correct: 0,
+          incorrect: 20,
+          totalTimeMs: 0,
+          timedCount: 0,
+          lastSeenAt: 1,
+        },
+        'ar:ل': {
+          keyId: 'ar:ل',
+          seen: 20,
+          correct: 0,
+          incorrect: 20,
+          totalTimeMs: 0,
+          timedCount: 0,
+          lastSeenAt: 2,
+        },
+      },
+    }
+
+    const lesson = planLesson(progress, PHRASES, { rng: mulberry32(14), now: 0 })
+
+    expect(lesson.newKeys).toEqual([])
+  })
+
+  it('covers every weak key when new keys are locked', () => {
+    let progress = progressWith(['ar:ا', 'ar:ل'], 2, 2)
+    const weakKeys = ['ar:ة', 'ar:ئ', 'ar:ظ', 'ar:ث', 'ar:ذ', 'ar:غ']
+    const keys = { ...progress.keys }
+    weakKeys.forEach((keyId, index) => {
+      keys[keyId] = {
+        keyId,
+        seen: 4,
+        correct: 2,
+        incorrect: 2,
+        totalTimeMs: 0,
+        timedCount: 0,
+        lastSeenAt: index + 1,
+      }
+    })
+    progress = { ...progress, keys }
+
+    const lesson = planLesson(progress, PHRASES, { rng: mulberry32(15), now: 0 })
+
+    expect(lesson.newKeys).toEqual([])
+    for (const keyId of weakKeys) {
+      expect(lesson.exercises.some((exercise) => targetIds(exercise).includes(keyId))).toBe(true)
     }
   })
 
